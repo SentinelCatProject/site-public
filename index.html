@@ -1,15 +1,39 @@
 <!doctype html>
 <html lang="ca" class="no-js">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>SentinelCAT | Detecció passiva d'indicis digitals</title>
-  <meta name="description" content="SentinelCAT analitza el trànsit de xarxa d'un dispositiu per detectar possibles indicis de compromís digital en entorns controlats." />
+  <meta name="description"
+    content="SentinelCAT analitza el trànsit de xarxa d'un dispositiu per detectar possibles indicis de compromís digital en entorns controlats." />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-619BLZPP42"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+
+    // Check if user has accepted cookies
+    if (localStorage.getItem('cookieConsent') === 'accepted') {
+      gtag('js', new Date());
+      gtag('config', 'G-619BLZPP42');
+    } else {
+      // Initialize gtag but don't send data yet
+      gtag('consent', 'default', {
+        'analytics_storage': 'denied'
+      });
+    }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,700&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,700&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
   <header>
     <div class="container nav">
@@ -179,7 +203,8 @@
             <p>Explica'ns el context i buscarem la millor configuració per al teu equip.</p>
           </div>
           <div class="cta-panel">
-            <p><strong>Projecte sense ànim de lucre:</strong> orientat a la seguretat pública i l'acompanyament responsable.</p>
+            <p><strong>Projecte sense ànim de lucre:</strong> orientat a la seguretat pública i l'acompanyament
+              responsable.</p>
             <p><strong>Contacte directe:</strong> <a href="mailto:info@sentinel.cat">info@sentinel.cat</a></p>
             <p>Quan ens escriguis, indica:</p>
             <p>Motiu de la consulta, organització, persona de contacte, correu institucional i un resum del cas.</p>
@@ -207,6 +232,22 @@
     </div>
   </footer>
 
+  <!-- Cookie Consent Banner -->
+  <div id="cookieConsent" class="cookie-banner hidden">
+    <div class="cookie-content">
+      <div class="cookie-text">
+        <h3>🍪 Cookies i privacitat</h3>
+        <p>Utilitzem Google Analytics per millorar la teva experiència. Les dades són anònimes i ens ajuden a entendre
+          com es fa servir el lloc.</p>
+      </div>
+      <div class="cookie-actions">
+        <button id="acceptCookies" class="cta cookie-btn">Acceptar</button>
+        <button id="rejectCookies" class="ghost cookie-btn">Rebutjar</button>
+      </div>
+    </div>
+  </div>
+
   <script src="main.js" defer></script>
 </body>
+
 </html>
